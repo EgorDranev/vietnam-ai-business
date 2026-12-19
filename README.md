@@ -1,17 +1,18 @@
 # Vietnam AI Business
 
-A concise concept site for an AI-enabled export sales service helping Vietnamese furniture manufacturers reach international B2B buyers.
+A concept website with two location-specific AI business plans for Vietnam.
 
-## Website
-
-This repository is configured for deployment to GitHub Pages from the `main` branch using GitHub Actions.
-
-The site entry point is [index.html](./index.html).
-
-
-## Location plans
+## Plans
 
 - [Ho Chi Minh City — AI-enabled export sales](./hcmc.html)
 - [Nha Trang — AI-enabled hospitality revenue](./nha-trang.html)
 
-The GitHub Pages workflow is configured to enable Pages and deploy the repository on pushes to `main`.
+## Publish with GitHub Pages
+
+The repository includes a GitHub Actions deployment workflow. For the first deployment, enable Pages in the repository settings:
+
+1. Open **Settings → Pages**.
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Open **Actions → Deploy website to GitHub Pages** and run the workflow, or push a new commit to `main`.
+
+The workflow then deploys `index.html`, `hcmc.html`, and `nha-trang.html`.
