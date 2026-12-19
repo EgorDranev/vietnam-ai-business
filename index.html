@@ -1,176 +1,70 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vietnam AI Business – Geschäftskonzept</title>
-  <style>
-    :root {
-      --ink: #172033;
-      --muted: #596579;
-      --accent: #176b58;
-      --accent-light: #e8f4ef;
-      --line: #dce4e8;
-      --paper: #ffffff;
-      --bg: #f3f6f7;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    }
-    .page {
-      max-width: 900px;
-      margin: 40px auto;
-      padding: 56px 64px;
-      background: var(--paper);
-      box-shadow: 0 12px 40px rgba(23, 32, 51, .08);
-      border-radius: 14px;
-    }
-    .eyebrow {
-      margin: 0 0 10px;
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: 750;
-      letter-spacing: .14em;
-      text-transform: uppercase;
-    }
-    h1 {
-      margin: 0;
-      font-size: clamp(32px, 5vw, 46px);
-      line-height: 1.15;
-      letter-spacing: -.035em;
-    }
-    .subtitle {
-      margin: 14px 0 36px;
-      color: var(--muted);
-      font-size: 21px;
-      line-height: 1.35;
-      max-width: 720px;
-    }
-    h2 {
-      margin: 38px 0 14px;
-      padding-bottom: 9px;
-      border-bottom: 1px solid var(--line);
-      font-size: 23px;
-      letter-spacing: -.02em;
-    }
-    h3 {
-      margin: 22px 0 8px;
-      font-size: 17px;
-    }
-    p { margin: 0 0 14px; }
-    ul, ol { margin: 8px 0 18px; padding-left: 24px; }
-    li { margin: 5px 0; padding-left: 2px; }
-    .highlight {
-      margin: 22px 0;
-      padding: 18px 22px;
-      border-left: 4px solid var(--accent);
-      background: var(--accent-light);
-      border-radius: 0 8px 8px 0;
-      font-weight: 650;
-    }
-    .phase {
-      padding: 15px 18px;
-      margin: 12px 0;
-      border: 1px solid var(--line);
-      border-radius: 9px;
-    }
-    .phase strong {
-      display: block;
-      margin-bottom: 5px;
-      color: var(--accent);
-    }
-    footer {
-      margin-top: 42px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 12px;
-    }
-    @media (max-width: 640px) {
-      .page { margin: 0; padding: 30px 22px; border-radius: 0; }
-      .subtitle { font-size: 18px; }
-      h2 { font-size: 21px; }
-    }
-    @media print {
-      body { background: white; }
-      .page { max-width: none; margin: 0; padding: 20mm; box-shadow: none; border-radius: 0; }
-      h2, h3 { break-after: avoid; }
-      li, p, .phase, .highlight { break-inside: avoid; }
-    }
-  </style>
-</head>
-<body>
-  <main class="page">
-    <p class="eyebrow">Geschäftskonzept · Vietnam</p>
-    <h1>Vietnam AI Business</h1>
-    <p class="subtitle">KI-gestützter internationaler Vertrieb für vietnamesische Möbelhersteller</p>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vietnam AI Business | Zwei Standortpläne</title>
+<style>
+:root{--ink:#172033;--muted:#5b6678;--green:#176b58;--pale:#eaf4ef;--line:#dce4e8;--bg:#f3f6f7;--white:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1000px;margin:40px auto;padding:58px 64px;background:var(--white);border-radius:16px;box-shadow:0 12px 40px #17203312}
+.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin:0 0 10px}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.1;letter-spacing:-.045em;margin:0}
+.lead{font-size:21px;color:var(--muted);max-width:780px;margin:16px 0 34px}
+h2{font-size:24px;margin:40px 0 12px;letter-spacing:-.025em}
+p{margin:0 0 14px}.callout{background:var(--pale);border-left:4px solid var(--green);padding:18px 22px;margin:22px 0;border-radius:0 9px 9px 0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:23px;display:flex;flex-direction:column;align-items:flex-start}
+.card .tag{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--green);font-weight:800}
+.card h3{margin:8px 0;font-size:23px}.card p{color:var(--muted);flex:1}
+.button{display:inline-block;margin-top:12px;padding:10px 15px;border-radius:7px;background:var(--green);color:white;text-decoration:none;font-weight:700}
+table{width:100%;border-collapse:collapse;margin:15px 0 22px}th,td{text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--line)}th{background:#f7f9fa}
+.small{font-size:14px;color:var(--muted)}footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:700px){.wrap{margin:0;padding:32px 22px;border-radius:0}.cards{grid-template-columns:1fr}.lead{font-size:18px}table{font-size:14px}th,td{padding:8px}}
+@media print{body{background:#fff}.wrap{box-shadow:none;margin:0;max-width:none;padding:15mm}}
+</style></head>
+<body><main class="wrap">
+<p class="eyebrow">Vietnam · AI-enabled business opportunities</p>
+<h1>Vietnam AI Business</h1>
+<p class="lead">Zwei Standortstrategien für den Aufbau eines KI-gestützten Unternehmens in Vietnam: internationaler B2B-Exportvertrieb in Ho-Chi-Minh-Stadt und mehrsprachige Umsatzoptimierung im Tourismus in Nha Trang.</p>
+<div class="callout"><strong>Wichtige Unterscheidung:</strong> Das sind zwei unterschiedliche Geschäftsmodelle, nicht nur dieselbe Lösung an zwei Standorten. HCMC fokussiert auf Exportwachstum für Hersteller. Nha Trang fokussiert auf Gästeanfragen, Direktbuchungen und Zusatzumsatz für Hotels und Tourismusbetriebe.</div>
 
-    <h2>1. Die Geschäftschance</h2>
-    <p>Vietnam ist ein bedeutender Produktions- und Exportstandort für Möbel. Viele kleine und mittelständische Hersteller verfügen über starke Produktionskapazitäten, haben jedoch begrenzte Ressourcen, um systematisch internationale B2B-Kunden zu identifizieren, zu gewinnen und langfristig zu betreuen.</p>
-    <p>Die Geschäftschance besteht darin, ein KI-gestütztes B2B-Unternehmen aufzubauen, das vietnamesischen Möbelherstellern hilft, insbesondere in den USA und Europa neue internationale Kunden zu gewinnen.</p>
-    <div class="highlight">Die zentrale strategische Entscheidung: Wir verkaufen Exportwachstum, nicht KI-Automatisierung. KI ist unser technologischer Wettbewerbsvorteil. Kunden bezahlen für qualifizierte Käuferkontakte und neue Geschäftsmöglichkeiten.</div>
+<h2>Die zwei Businesspläne</h2>
+<div class="cards">
+<section class="card">
+<span class="tag">Plan 01 · Export & Manufacturing</span>
+<h3>Ho-Chi-Minh-Stadt</h3>
+<p>AI-powered Export Sales für vietnamesische Möbelhersteller und exportorientierte Produzenten. Käuferrecherche, qualifizierte internationale Leads, personalisierte Ansprache und Pipeline-Management.</p>
+<a class="button" href="hcmc.html">Businessplan HCMC →</a>
+</section>
+<section class="card">
+<span class="tag">Plan 02 · Tourism & Hospitality</span>
+<h3>Nha Trang</h3>
+<p>AI-powered Guest Acquisition & Revenue für Hotels, Resorts und Tourismusunternehmen. Mehrsprachige Anfragen, Buchungs-Follow-ups, Direktbuchungen und Zusatzverkäufe.</p>
+<a class="button" href="nha-trang.html">Businessplan Nha Trang →</a>
+</section>
+</div>
 
-    <h2>2. Erste Zielkundengruppe</h2>
-    <p>Kleine und mittelständische vietnamesische Möbelhersteller und Exporteure, die internationale B2B-Märkte bedienen.</p>
-    <p><strong>Ideale Kunden:</strong></p>
-    <ul>
-      <li>Hersteller mit etablierten Produktionskapazitäten und Exporterfahrung.</li>
-      <li>Unternehmen, die ihren internationalen Kundenstamm erweitern möchten.</li>
-      <li>Firmen, die stark auf Messen, Vermittler, Distributoren oder bestehende Kundenbeziehungen angewiesen sind.</li>
-      <li>Exportorientierte Unternehmen, die ihren Umsatz steigern möchten, ohne ihr Vertriebsteam proportional auszubauen.</li>
-    </ul>
-    <p><strong>Erster Fokus:</strong> Holz-, Outdoor-, Hotel- und Objektmöbel.</p>
+<h2>Direkter Vergleich</h2>
+<table>
+<thead><tr><th>Kriterium</th><th>HCMC</th><th>Nha Trang</th></tr></thead>
+<tbody>
+<tr><td><strong>Kernkunde</strong></td><td>Möbelhersteller und Exporteure</td><td>Hotels, Resorts und Touranbieter</td></tr>
+<tr><td><strong>Wertversprechen</strong></td><td>Mehr qualifizierte internationale Käufer und neue Exportchancen</td><td>Mehr konvertierte Anfragen, Direktbuchungen und Zusatzumsatz</td></tr>
+<tr><td><strong>KI-Anwendung</strong></td><td>Buyer intelligence, Account Research, personalisierter Outbound, CRM</td><td>Mehrsprachiger Guest Assistant, Lead Capture, Follow-up, Upsell</td></tr>
+<tr><td><strong>Erster Pilot</strong></td><td>6–8 Wochen mit einem Produkttyp und einem Exportmarkt</td><td>4–6 Wochen mit einem Anfragekanal und klarer Mitarbeiterübergabe</td></tr>
+<tr><td><strong>Langfristiges Produkt</strong></td><td>Vertical SaaS für Exportvertrieb und Buyer Intelligence</td><td>Vertical SaaS / Revenue Operations für Hospitality</td></tr>
+<tr><td><strong>Hauptrisiko</strong></td><td>Lange B2B-Verkaufszyklen und Datenqualität</td><td>Saisonalität, Integrationen und fehlerfreie mehrsprachige Kommunikation</td></tr>
+</tbody></table>
 
-    <h2>3. Kernlösung</h2>
-    <p>Ein KI-gestützter Vertriebs- und Business-Development-Service für den Export.</p>
-    <p><strong>Wir unterstützen Hersteller dabei:</strong></p>
-    <ul>
-      <li>Internationale Käufer, Importeure, Großhändler, Einzelhändler und Einkaufsorganisationen gezielt zu identifizieren.</li>
-      <li>Qualifizierte Käuferdatenbanken nach Produktkategorie, Region und Unternehmensprofil aufzubauen.</li>
-      <li>Käuferbedürfnisse, Beschaffungsaktivitäten und relevante Entscheider zu recherchieren.</li>
-      <li>Personalisierte Vertriebsansprache und Produktpräsentationen zu erstellen.</li>
-      <li>Follow-ups zu automatisieren und Leads über CRM-Workflows zu verwalten.</li>
-      <li>Vertriebsaktivitäten zu messen und die internationale Pipeline kontinuierlich zu optimieren.</li>
-    </ul>
-    <p>Ziel ist der Aufbau eines wiederholbaren Exportvertriebssystems, nicht lediglich der Verkauf von Software.</p>
+<h2>Empfohlene Validierungslogik</h2>
+<ol>
+<li><strong>Nicht beide Produkte gleichzeitig bauen.</strong> Beide Märkte mit Gesprächen und kleinen bezahlten Tests prüfen.</li>
+<li><strong>Je Markt 15–20 Interviews.</strong> Mit Entscheidern sprechen und den wirtschaftlichen Wert des Problems quantifizieren.</li>
+<li><strong>Je Markt 2–3 Pilotkunden anstreben.</strong> Ein Pilot gilt nur dann als validiert, wenn Kunden bezahlen und ein messbares Ergebnis bestätigen.</li>
+<li><strong>Nach 90 Tagen vergleichen.</strong> Zahlungsbereitschaft, Verkaufsdauer, Wiederholbarkeit, Kundenbindung, Marge und Zugang zu Entscheidern bewerten.</li>
+</ol>
+<div class="callout"><strong>Vorläufige strategische Einschätzung:</strong> HCMC ist die naheliegendere Fortsetzung der bestehenden Export-Sales-Idee und hat einen breiteren Industrie-, Handels- und Technologieverbund. Nha Trang bietet eine klar abgegrenzte Hospitality-Anwendung und einen messbaren Nachfragekontext, ist aber stärker von Tourismuszyklen und operativen Hotelintegrationen abhängig. Die endgültige Priorität sollte von bezahlten Piloten abhängen, nicht allein von Marktgröße.</div>
 
-    <h2>4. Geschäftsmodell</h2>
-    <div class="phase">
-      <strong>Phase 1 – KI-gestützter Managed Service</strong>
-      Einrichtungsgebühr plus monatliche Servicegebühr für Käuferrecherche, Vertriebsautomatisierung, Outreach-Infrastruktur und Pipeline-Management.
-    </div>
-    <div class="phase">
-      <strong>Phase 2 – Standardisierte Lösung</strong>
-      Wiederverwendbare Workflows, Buyer Intelligence und Vertriebsautomatisierung speziell für Möbelhersteller.
-    </div>
-    <div class="phase">
-      <strong>Phase 3 – Vertical SaaS</strong>
-      Entwicklung einer Softwareplattform für exportorientierte Hersteller, die Buyer Discovery, KI-Vertriebsworkflows, CRM und Exportvertriebsanalysen kombiniert.
-    </div>
-
-    <h2>5. Markteintritt</h2>
-    <p>Start in Ho-Chi-Minh-Stadt und den umliegenden Produktions- und Exportregionen.</p>
-    <ol>
-      <li>Gespräche mit 15–20 Möbelherstellern und Exporteuren führen.</li>
-      <li>Bestehende Prozesse zur internationalen Kundengewinnung und zentrale Vertriebsprobleme verstehen.</li>
-      <li>Zahlungsbereitschaft für qualifizierte Käuferakquise und Vertriebsautomatisierung validieren.</li>
-      <li>Zwei bis drei zahlende Pilotkunden gewinnen.</li>
-      <li>Mehrwert anhand qualifizierter Leads, Käufergespräche, RFQs und wachsender Vertriebspipeline nachweisen.</li>
-      <li>Das Angebot standardisieren, bevor in eigene Software investiert wird.</li>
-    </ol>
-
-    <h2>6. Strategische Vision</h2>
-    <p>Aufbau eines international ausgerichteten KI-Unternehmens, das vietnamesische Hersteller dabei unterstützt, global wettbewerbsfähiger zu werden.</p>
-    <p>Vietnam dient als erster Kunden- und operativer Markt. Langfristig ist eine Expansion in weitere exportorientierte Branchen sowie Märkte in Asien, Europa und Nordamerika möglich.</p>
-
-    <h2>7. Aktuelle Exploration</h2>
-    <p>Das unmittelbare Ziel ist die Validierung der Geschäftschance, der Aufbau lokaler Netzwerke und die Identifikation potenzieller Pilotkunden und Partner im vietnamesischen Möbelproduktions- und Exportökosystem.</p>
-
-    <footer>Vietnam AI Business · Opportunity Plan</footer>
-  </main>
-</body>
-</html>
+<p class="small">Marktdaten, Quellen, Pilotumfang, Risiken und KPIs sind in den jeweiligen Standortplänen dokumentiert. Sämtliche Preis- und Nachfrageannahmen sind Hypothesen, bis sie mit lokalen Kunden validiert wurden.</p>
+<footer>Vietnam AI Business · Opportunity plans for Ho Chi Minh City and Nha Trang, Vietnam.</footer>
+</main></body></html>
